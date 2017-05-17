@@ -18,7 +18,7 @@ One style of Behavior-Driven Development where the behavior of the system is exp
 
 There are several context/specification frameworks available for the .Net platform, the most mature of which is [Machine.Specifications](https://github.com/machine/machine.specifications) (a.k.a. MSpec).  While MSpec is a great context/specification framework, switching to a new framework can often be problematic for teams which already have a large suite of tests written in NUnit.  Additionally, 3rd-party tooling support for NUnit can be a fairly compelling reason to stay with NUnit.  The NUnit.Specifications library was created for teams which are required or need to use NUnit, but want to practice BDD.
 
-NUnit.Specifications was modeled after the Machine.Specifications API, but utilizes NUnit as it's underlying test runner.
+NUnit.Specifications was modeled after the Machine.Specifications API, but utilizes NUnit as its underlying test runner.
 
 # An Example
 The following is an example specification:
